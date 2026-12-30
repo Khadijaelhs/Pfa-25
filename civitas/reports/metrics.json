@@ -1,0 +1,621 @@
+{
+  "date_entrainement": "2026-12-29T18:57:25",
+  "modeles": {
+    "W": {
+      "series": [
+        "new-york/demandes",
+        "new-york/proprete",
+        "new-york/eau",
+        "chicago/demandes",
+        "san-francisco/demandes"
+      ],
+      "lignes_apprentissage": 7820,
+      "horizon": 8,
+      "backtest": {
+        "periode_test": "2026-06-29 → 2026-12-21",
+        "n_previsions": 900,
+        "global": {
+          "civitas": {
+            "MAE": 1604.77,
+            "MAPE": 6.15
+          },
+          "naif": {
+            "MAE": 2385.26,
+            "MAPE": 11.63
+          },
+          "naif_saisonnier": {
+            "MAE": 2208.85,
+            "MAPE": 10.71
+          },
+          "moyenne_mobile": {
+            "MAE": 2269.25,
+            "MAPE": 11.17
+          }
+        },
+        "couverture_intervalle": 0.941,
+        "couverture_cible": 0.8,
+        "par_horizon": {
+          "1": {
+            "civitas": 6.41,
+            "naif_saisonnier": 10.84,
+            "naif": 10.55
+          },
+          "2": {
+            "civitas": 6.02,
+            "naif_saisonnier": 10.59,
+            "naif": 10.13
+          },
+          "3": {
+            "civitas": 6.0,
+            "naif_saisonnier": 10.82,
+            "naif": 10.79
+          },
+          "4": {
+            "civitas": 6.22,
+            "naif_saisonnier": 10.92,
+            "naif": 10.82
+          },
+          "5": {
+            "civitas": 5.87,
+            "naif_saisonnier": 10.86,
+            "naif": 10.9
+          },
+          "6": {
+            "civitas": 5.82,
+            "naif_saisonnier": 10.46,
+            "naif": 12.44
+          },
+          "7": {
+            "civitas": 6.28,
+            "naif_saisonnier": 10.45,
+            "naif": 12.93
+          },
+          "8": {
+            "civitas": 6.63,
+            "naif_saisonnier": 10.63,
+            "naif": 15.67
+          }
+        },
+        "par_serie": {
+          "new-york/demandes": {
+            "civitas": {
+              "MAE": 3633.72,
+              "MAPE": 4.75
+            },
+            "naif": {
+              "MAE": 4508.81,
+              "MAPE": 6.11
+            },
+            "naif_saisonnier": {
+              "MAE": 4882.82,
+              "MAPE": 6.37
+            },
+            "moyenne_mobile": {
+              "MAE": 4064.12,
+              "MAPE": 5.53
+            }
+          },
+          "new-york/proprete": {
+            "civitas": {
+              "MAE": 336.29,
+              "MAPE": 6.21
+            },
+            "naif": {
+              "MAE": 648.41,
+              "MAPE": 12.7
+            },
+            "naif_saisonnier": {
+              "MAE": 627.27,
+              "MAPE": 11.79
+            },
+            "moyenne_mobile": {
+              "MAE": 633.0,
+              "MAPE": 12.59
+            }
+          },
+          "new-york/eau": {
+            "civitas": {
+              "MAE": 394.45,
+              "MAPE": 8.34
+            },
+            "naif": {
+              "MAE": 912.76,
+              "MAPE": 20.18
+            },
+            "naif_saisonnier": {
+              "MAE": 760.98,
+              "MAPE": 17.54
+            },
+            "moyenne_mobile": {
+              "MAE": 805.47,
+              "MAPE": 18.66
+            }
+          },
+          "chicago/demandes": {
+            "civitas": {
+              "MAE": 3021.61,
+              "MAPE": 7.78
+            },
+            "naif": {
+              "MAE": 4824.22,
+              "MAPE": 12.85
+            },
+            "naif_saisonnier": {
+              "MAE": 3055.37,
+              "MAPE": 7.96
+            },
+            "moyenne_mobile": {
+              "MAE": 4945.03,
+              "MAPE": 13.54
+            }
+          },
+          "san-francisco/demandes": {
+            "civitas": {
+              "MAE": 637.77,
+              "MAPE": 3.66
+            },
+            "naif": {
+              "MAE": 1032.11,
+              "MAPE": 6.3
+            },
+            "naif_saisonnier": {
+              "MAE": 1717.83,
+              "MAPE": 9.88
+            },
+            "moyenne_mobile": {
+              "MAE": 898.64,
+              "MAPE": 5.52
+            }
+          }
+        },
+        "selection": {
+          "new-york/demandes": {
+            "methode": "civitas",
+            "MAPE": 4.75
+          },
+          "new-york/proprete": {
+            "methode": "civitas",
+            "MAPE": 6.21
+          },
+          "new-york/eau": {
+            "methode": "civitas",
+            "MAPE": 8.34
+          },
+          "chicago/demandes": {
+            "methode": "civitas",
+            "MAPE": 7.78
+          },
+          "san-francisco/demandes": {
+            "methode": "civitas",
+            "MAPE": 3.66
+          }
+        },
+        "classification": {
+          "f1_macro_civitas": 0.472,
+          "f1_macro_persistance": 0.329,
+          "f1_macro_toujours_normal": 0.223,
+          "exactitude_civitas": 0.708,
+          "matrice_confusion": [
+            [
+              109,
+              11,
+              0,
+              0
+            ],
+            [
+              133,
+              511,
+              55,
+              27
+            ],
+            [
+              10,
+              27,
+              11,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              6
+            ]
+          ],
+          "classes": [
+            "Bas",
+            "Normal",
+            "Élevé",
+            "Critique"
+          ],
+          "repartition_test": {
+            "Bas": 120,
+            "Normal": 726,
+            "Élevé": 48,
+            "Critique": 6
+          }
+        }
+      },
+      "importance_variables": {
+        "season_level": 0.1926,
+        "month": 0.1909,
+        "volatility": 0.1023,
+        "cos_season": 0.0876,
+        "ref_level": 0.0772,
+        "sin_season": 0.0574,
+        "holidays_target": 0.0471,
+        "season_ratio": 0.0433,
+        "lag_0": 0.0352,
+        "trend": 0.0265,
+        "h": 0.0255,
+        "lag_4": 0.025
+      },
+      "quantiles_conformes": {
+        "1": 0.09,
+        "2": 0.0938,
+        "3": 0.092,
+        "4": 0.1034,
+        "5": 0.1075,
+        "6": 0.113,
+        "7": 0.1233,
+        "8": 0.1267
+      }
+    },
+    "M": {
+      "series": [
+        "rouen/eau-pompage",
+        "rouen/eau-production"
+      ],
+      "lignes_apprentissage": 768,
+      "horizon": 6,
+      "backtest": {
+        "periode_test": "2021-05-01 → 2022-04-01",
+        "n_previsions": 108,
+        "global": {
+          "civitas": {
+            "MAE": 166.84,
+            "MAPE": 39.89
+          },
+          "naif": {
+            "MAE": 144.02,
+            "MAPE": 38.92
+          },
+          "naif_saisonnier": {
+            "MAE": 186.5,
+            "MAPE": 42.29
+          },
+          "moyenne_mobile": {
+            "MAE": 147.99,
+            "MAPE": 39.15
+          }
+        },
+        "couverture_intervalle": 0.63,
+        "couverture_cible": 0.8,
+        "par_horizon": {
+          "1": {
+            "civitas": 28.08,
+            "naif_saisonnier": 39.31,
+            "naif": 22.49
+          },
+          "2": {
+            "civitas": 36.82,
+            "naif_saisonnier": 41.7,
+            "naif": 34.75
+          },
+          "3": {
+            "civitas": 44.24,
+            "naif_saisonnier": 44.33,
+            "naif": 43.06
+          },
+          "4": {
+            "civitas": 45.58,
+            "naif_saisonnier": 43.53,
+            "naif": 44.33
+          },
+          "5": {
+            "civitas": 48.22,
+            "naif_saisonnier": 43.18,
+            "naif": 48.15
+          },
+          "6": {
+            "civitas": 42.36,
+            "naif_saisonnier": 42.89,
+            "naif": 50.91
+          }
+        },
+        "par_serie": {
+          "rouen/eau-pompage": {
+            "civitas": {
+              "MAE": 64.05,
+              "MAPE": 24.79
+            },
+            "naif": {
+              "MAE": 63.26,
+              "MAPE": 25.17
+            },
+            "naif_saisonnier": {
+              "MAE": 89.14,
+              "MAPE": 35.15
+            },
+            "moyenne_mobile": {
+              "MAE": 62.43,
+              "MAPE": 24.14
+            }
+          },
+          "rouen/eau-production": {
+            "civitas": {
+              "MAE": 281.72,
+              "MAPE": 56.77
+            },
+            "naif": {
+              "MAE": 234.29,
+              "MAPE": 54.28
+            },
+            "naif_saisonnier": {
+              "MAE": 295.32,
+              "MAPE": 50.28
+            },
+            "moyenne_mobile": {
+              "MAE": 243.62,
+              "MAPE": 55.93
+            }
+          }
+        },
+        "selection": {
+          "rouen/eau-pompage": {
+            "methode": "moyenne_mobile",
+            "MAPE": 24.14
+          },
+          "rouen/eau-production": {
+            "methode": "naif",
+            "MAPE": 54.28
+          }
+        },
+        "classification": {
+          "f1_macro_civitas": 0.201,
+          "f1_macro_persistance": 0.29,
+          "f1_macro_toujours_normal": 0.068,
+          "exactitude_civitas": 0.231,
+          "matrice_confusion": [
+            [
+              3,
+              12,
+              11,
+              1
+            ],
+            [
+              2,
+              10,
+              2,
+              3
+            ],
+            [
+              7,
+              13,
+              0,
+              4
+            ],
+            [
+              7,
+              21,
+              0,
+              12
+            ]
+          ],
+          "classes": [
+            "Bas",
+            "Normal",
+            "Élevé",
+            "Critique"
+          ],
+          "repartition_test": {
+            "Bas": 27,
+            "Normal": 17,
+            "Élevé": 24,
+            "Critique": 40
+          }
+        }
+      },
+      "importance_variables": {
+        "ref_level": 0.2933,
+        "h": 0.1007,
+        "volatility": 0.0989,
+        "season_ratio": 0.0711,
+        "season_level": 0.0594,
+        "trend": 0.0555,
+        "month": 0.0515,
+        "sin_season": 0.0497,
+        "lag_0": 0.0491,
+        "cos_season": 0.038,
+        "lag_5": 0.0362,
+        "lag_4": 0.0353
+      },
+      "quantiles_conformes": {
+        "1": 0.3779,
+        "2": 0.395,
+        "3": 0.4541,
+        "4": 0.4375,
+        "5": 0.4751,
+        "6": 0.4472
+      }
+    },
+    "A": {
+      "type": "TrendModel (Huber)",
+      "backtest": {
+        "MAPE_tendance": 7.55,
+        "MAPE_naif": 7.33,
+        "MAPE_apres_selection": 6.11,
+        "n": 81,
+        "selection": {
+          "rennes/dechets": {
+            "methode": "tendance",
+            "MAPE": 3.73
+          },
+          "rennes/om": {
+            "methode": "tendance",
+            "MAPE": 1.89
+          },
+          "rennes/recyclables": {
+            "methode": "naif",
+            "MAPE": 2.72
+          },
+          "rennes/electricite": {
+            "methode": "tendance",
+            "MAPE": 3.09
+          },
+          "rennes/gaz": {
+            "methode": "tendance",
+            "MAPE": 3.27
+          },
+          "rouen/electricite": {
+            "methode": "tendance",
+            "MAPE": 1.55
+          },
+          "rouen/gaz": {
+            "methode": "naif",
+            "MAPE": 14.39
+          },
+          "paris/electricite": {
+            "methode": "tendance",
+            "MAPE": 1.3
+          },
+          "paris/gaz": {
+            "methode": "tendance",
+            "MAPE": 15.54
+          },
+          "marseille/electricite": {
+            "methode": "naif",
+            "MAPE": 4.97
+          },
+          "marseille/gaz": {
+            "methode": "tendance",
+            "MAPE": 17.05
+          },
+          "lyon/electricite": {
+            "methode": "tendance",
+            "MAPE": 3.21
+          },
+          "lyon/gaz": {
+            "methode": "naif",
+            "MAPE": 7.67
+          },
+          "toulouse/electricite": {
+            "methode": "tendance",
+            "MAPE": 3.34
+          },
+          "toulouse/gaz": {
+            "methode": "tendance",
+            "MAPE": 7.64
+          },
+          "nice/electricite": {
+            "methode": "tendance",
+            "MAPE": 1.3
+          },
+          "nice/gaz": {
+            "methode": "naif",
+            "MAPE": 13.16
+          },
+          "nantes/electricite": {
+            "methode": "naif",
+            "MAPE": 3.89
+          },
+          "nantes/gaz": {
+            "methode": "naif",
+            "MAPE": 7.69
+          },
+          "montpellier/electricite": {
+            "methode": "tendance",
+            "MAPE": 4.41
+          },
+          "montpellier/gaz": {
+            "methode": "naif",
+            "MAPE": 11.25
+          },
+          "strasbourg/electricite": {
+            "methode": "naif",
+            "MAPE": 6.52
+          },
+          "strasbourg/gaz": {
+            "methode": "naif",
+            "MAPE": 4.34
+          },
+          "bordeaux/electricite": {
+            "methode": "naif",
+            "MAPE": 3.98
+          },
+          "bordeaux/gaz": {
+            "methode": "tendance",
+            "MAPE": 7.45
+          },
+          "lille/electricite": {
+            "methode": "tendance",
+            "MAPE": 3.1
+          },
+          "lille/gaz": {
+            "methode": "naif",
+            "MAPE": 6.63
+          }
+        }
+      }
+    }
+  },
+  "profils": {
+    "silhouette": 0.428,
+    "clusters": [
+      {
+        "id": 0,
+        "nom": "Mixte résidentiel / agricole",
+        "communes": 1667,
+        "centre": {
+          "résidentiel": 0.534,
+          "tertiaire": 0.102,
+          "industriel": 0.042,
+          "agricole": 0.321
+        }
+      },
+      {
+        "id": 1,
+        "nom": "Mixte industriel / résidentiel",
+        "communes": 2553,
+        "centre": {
+          "résidentiel": 0.259,
+          "tertiaire": 0.123,
+          "industriel": 0.591,
+          "agricole": 0.026
+        }
+      },
+      {
+        "id": 2,
+        "nom": "Mixte tertiaire / résidentiel",
+        "communes": 2869,
+        "centre": {
+          "résidentiel": 0.343,
+          "tertiaire": 0.55,
+          "industriel": 0.086,
+          "agricole": 0.021
+        }
+      },
+      {
+        "id": 3,
+        "nom": "Dominante résidentiel",
+        "communes": 10486,
+        "centre": {
+          "résidentiel": 0.828,
+          "tertiaire": 0.109,
+          "industriel": 0.02,
+          "agricole": 0.042
+        }
+      },
+      {
+        "id": 4,
+        "nom": "Mixte résidentiel / tertiaire",
+        "communes": 6723,
+        "centre": {
+          "résidentiel": 0.6,
+          "tertiaire": 0.266,
+          "industriel": 0.098,
+          "agricole": 0.036
+        }
+      }
+    ]
+  }
+}

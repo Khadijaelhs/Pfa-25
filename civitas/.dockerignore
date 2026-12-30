@@ -1,0 +1,6 @@
+models/
+data/users.json
+data/live/
+data/custom/
+dist/
+**/__pycache__

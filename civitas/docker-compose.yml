@@ -1,0 +1,13 @@
+services:
+  civitas:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      CIVITAS_SECRET_KEY: "remplacez-par-une-longue-chaine-aleatoire"
+      CIVITAS_ADMIN_PASSWORD: "civitas2026"
+    volumes:
+      - ./data/live:/civitas/data/live
+      - ./data/custom:/civitas/data/custom
+      - ./models:/civitas/models
+      - ./reports:/civitas/reports

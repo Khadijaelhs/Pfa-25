@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Civitas — Pilotage des services publics</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f2744'/%3E%3Cpath d='M6 26V14h4v12M12 26V8h5v18M19 26V12h4v14M24 26v-8h3v8' fill='%2360a5fa'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/vendor/fonts/inter.css">
+  <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/static/css/civitas.css">
+  <script src="/static/vendor/echarts.min.js"></script>
+  <script src="/static/vendor/leaflet/leaflet.js"></script>
+</head>
+<body>
+  <!-- Connexion -->
+  <div id="login-view" class="login-wrap hidden">
+    <form class="login form" id="login-form" autocomplete="on">
+      <div class="brand" data-brand></div>
+      <label>Identifiant<input name="login" required autocomplete="username" value=""></label>
+      <label>Mot de passe<input name="password" type="password" required autocomplete="current-password"></label>
+      <div class="err" id="login-err"></div>
+      <button class="btn" type="submit">Se connecter</button>
+      <p class="muted" style="font-size:12px;margin:0">Comptes de démonstration créés au premier lancement : voir le README.</p>
+    </form>
+  </div>
+
+  <!-- Application -->
+  <div id="app-view" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand" data-brand></div>
+      <nav class="nav" id="nav"></nav>
+      <div class="side-foot">
+        <div class="slogan" id="slogan"></div>
+        <button class="logout" id="logout"></button>
+      </div>
+    </aside>
+    <main class="main">
+      <div id="demo-banner" class="demo-banner hidden"></div>
+      <header class="topbar">
+        <div class="search">
+          <span id="search-ico"></span>
+          <input id="search" placeholder="Rechercher une ville, un service…" autocomplete="off">
+          <div id="search-results" class="search-results hidden"></div>
+        </div>
+        <div class="city-select" title="Changer de ville">
+          <span id="pin-ico"></span>
+          <select id="city-select"></select>
+        </div>
+        <div class="top-right">
+          <button class="bell" id="bell" title="Alertes"><span id="bell-ico"></span><span class="badge hidden" id="bell-count">0</span></button>
+          <div class="user"><div class="avatar" id="avatar">?</div><span><span id="user-name"></span><small id="user-role"></small></span></div>
+        </div>
+      </header>
+      <section id="page"></section>
+    </main>
+  </div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
